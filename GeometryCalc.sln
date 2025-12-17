@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35323.107
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeometryCalc", "GeometryCalc\GeometryCalc.csproj", "{02E0F256-28E4-4C50-9DC1-806CA34485B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02E0F256-28E4-4C50-9DC1-806CA34485B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02E0F256-28E4-4C50-9DC1-806CA34485B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02E0F256-28E4-4C50-9DC1-806CA34485B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02E0F256-28E4-4C50-9DC1-806CA34485B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20B14740-4DF6-49D9-AE5B-3775CCB951DB}
+	EndGlobalSection
+EndGlobal

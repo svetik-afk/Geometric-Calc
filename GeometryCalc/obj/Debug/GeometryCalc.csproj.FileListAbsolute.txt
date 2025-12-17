@@ -1,0 +1,7 @@
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\bin\Debug\GeometryCalc.exe.config
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\bin\Debug\GeometryCalc.exe
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\bin\Debug\GeometryCalc.pdb
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\obj\Debug\GeometryCalc.csproj.AssemblyReference.cache
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\obj\Debug\GeometryCalc.csproj.CoreCompileInputs.cache
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\obj\Debug\GeometryCalc.exe
+C:\Users\Артем\Documents\мдк01.01\GeometryCalc\GeometryCalc\obj\Debug\GeometryCalc.pdb
