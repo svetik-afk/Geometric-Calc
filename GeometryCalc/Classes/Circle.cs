@@ -24,6 +24,13 @@ namespace GeometryCalc.Classes
             return 2 * Math.PI * radius;
         }
 
-        
+        // 2 коммит: площадь круга
+        public double CalculateArea()
+        {
+            return Math.PI * radius * radius;
+        }
+
+
+
     }
 }
