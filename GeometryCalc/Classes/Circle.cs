@@ -30,6 +30,11 @@ namespace GeometryCalc.Classes
             return Math.PI * radius * radius;
         }
 
+        // 3 коммит: объем шара
+        public double CalculateSphereVolume()
+        {
+            return (4.0 / 3.0) * Math.PI * Math.Pow(radius, 3);
+        }
 
 
     }

@@ -17,6 +17,7 @@ namespace GeometryCalc
             Circle circle = new Circle(radius);
             Console.WriteLine($"Длина окружности: {circle.CalculateCircumference():F2}");
             Console.WriteLine($"Площадь круга: {circle.CalculateArea():F2}");
+            Console.WriteLine($"Объем шара: {circle.CalculateSphereVolume():F2}");
         }
     }
 }
