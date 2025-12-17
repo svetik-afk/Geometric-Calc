@@ -19,6 +19,7 @@ namespace GeometryCalc
 
             Rectangle rectangle = new Rectangle(length, width);
             Console.WriteLine($"Периметр прямоугольника: {rectangle.CalculatePerimeter():F2}");
+            Console.WriteLine($"Площадь прямоугольника: {rectangle.CalculateArea():F2}");
         }
     }
 }

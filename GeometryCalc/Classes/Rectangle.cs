@@ -25,5 +25,11 @@ namespace GeometryCalc.Classes
         {
             return 2 * (length + width);
         }
+
+        // 2 коммит на ветке: площадь прямоугольника
+        public double CalculateArea()
+        {
+            return length * width;
+        }
     }
 }
