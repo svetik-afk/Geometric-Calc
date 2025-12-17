@@ -11,13 +11,14 @@ namespace GeometryCalc
     {
         static void Main(string[] args)
         {
-            Console.Write("Введите радиус круга: ");
-            double radius = Convert.ToDouble(Console.ReadLine());
+            Console.Write("Введите длину прямоугольника: ");
+            double length = Convert.ToDouble(Console.ReadLine());
 
-            Circle circle = new Circle(radius);
-            Console.WriteLine($"Длина окружности: {circle.CalculateCircumference():F2}");
-            Console.WriteLine($"Площадь круга: {circle.CalculateArea():F2}");
-            Console.WriteLine($"Объем шара: {circle.CalculateSphereVolume():F2}");
+            Console.Write("Введите ширину прямоугольника: ");
+            double width = Convert.ToDouble(Console.ReadLine());
+
+            Rectangle rectangle = new Rectangle(length, width);
+            Console.WriteLine($"Периметр прямоугольника: {rectangle.CalculatePerimeter():F2}");
         }
     }
 }
